@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-145758-228F-ExactWidthRangeForRectanglePartitionAsymptotics",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For integers $1\\le m\\le n$, let $p(m,n)$ count the multisets of rectangles with positive integer side lengths that admit an axis-parallel tiling of $[0,m]\\times[0,n]$. A rectangle type is identified with its quarter-turn, and each realizable multiset is counted once. Let $H_m=\\sum_{a=1}^{m}\\frac1a$ and write the leading term in the paper's Theorem One dot Two as\n\n$$\n\\mathcal L_m(mn)=\n\\frac{(m!)^{m-\\frac12}\\pi^{\\binom m2}}{2\\sqrt{2^m mn}}\n\\left(\\frac{H_m}{6mn}\\right)^{\\frac{m^2+1}{4}}\n\\exp\\!\\left(\\pi\\sqrt{\\frac23\\,mnH_m}\\right).\n$$\n\nProve that this leading term remains an asymptotic equivalent along a width sequence satisfying the assumptions precisely under the following condition.\n\n$$\n\\frac{p(m(n),n)}{\\mathcal L_{m(n)}(m(n)n)}\\longrightarrow 1\n\\quad\\Longleftrightarrow\\quad\n\\frac{m(n)^7 H_{m(n)}}{n}\\longrightarrow 0\n\\qquad (n\\to\\infty).\n$$",
+          "title": "Exact width range for rectangle partition asymptotics",
+          "value": "The criterion identifies exactly which width sequences preserve the full rectangle partition asymptotic, including its multiplicative prefactor."
+        },
+        "zh": {
+          "statement": "对整数 $1\\le m\\le n$，设 $p(m,n)$ 为能够沿坐标轴方向铺满 $[0,m]\\times[0,n]$ 的正整数边长矩形多重集数。相差四分之一转的矩形视为同一类型，每个可实现的多重集只计一次。设 $H_m=\\sum_{a=1}^{m}\\frac1a$，将原文定理一点二的渐近首项记为\n\n$$\n\\mathcal L_m(mn)=\n\\frac{(m!)^{m-\\frac12}\\pi^{\\binom m2}}{2\\sqrt{2^m mn}}\n\\left(\\frac{H_m}{6mn}\\right)^{\\frac{m^2+1}{4}}\n\\exp\\!\\left(\\pi\\sqrt{\\frac23\\,mnH_m}\\right).\n$$\n\n证明对满足假设的任意宽度序列，原渐近等价成立的充要条件如下。\n\n$$\n\\frac{p(m(n),n)}{\\mathcal L_{m(n)}(m(n)n)}\\longrightarrow 1\n\\quad\\Longleftrightarrow\\quad\n\\frac{m(n)^7 H_{m(n)}}{n}\\longrightarrow 0\n\\qquad (n\\to\\infty).\n$$",
+          "title": "矩形分拆渐近公式的精确宽度范围",
+          "value": "该判据确定了原矩形分拆渐近公式对哪些宽度序列仍然成立，并保留完整的乘法前因子。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Krystian Gajdzica",
+          "Robin Visser",
+          "Maciej Zakarczemny",
+          "Błażej Żmija"
+        ],
+        "locator": "Section Six, first item, second sentence, on page sixteen, with the leading term in Theorem One dot Two. 第六节第一项第二句，见第十六页。所用渐近首项见定理一点二。",
+        "path": "README.md",
+        "prior_credit": "Gajdzica, Visser, Zakarczemny, and Żmija proved the fixed-width equivalent and posed the width-range question. The fixed Trureturing note records the written proof of both directions of the width criterion, publicly posted by loning. 四位原作者证明了固定宽度的等价式，并提出宽度范围问题。固定的 Trureturing 笔记收录了 loning 公开发布的充要性书面证明。",
+        "revision": "936dd3974081fa1b8f8d6f02609bada4744915dc",
+        "sha256": "b14a70c84d4de70ef1d8a9d3c3559a6b0cd53563cb6b1627911d1278ddcc2ae8"
+      },
+      "state": "preparing",
+      "target_digest": "750eec2ba41250582b6f7bdef569c6535abf46d0c5159f2e3b17944b87f57b3f"
+    }
+  }
 }
