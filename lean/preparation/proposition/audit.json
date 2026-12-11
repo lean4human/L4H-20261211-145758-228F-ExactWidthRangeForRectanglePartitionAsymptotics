@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Lemma Two dot One gives the short and long side bounds. Each piece has area at least one, so any type has at most the host area many copies. Shared boundaries are permitted.",
+      "clause": "rectangle-partition-count",
+      "conclusion": "The counted functions encode precisely the multisets admitting an axis parallel tiling, with the placement variables serving only as witnesses for membership.",
+      "definitions": "Sorting a positive side pair identifies the two orientations. Each multiplicity function is counted once by cardinality of a subtype, with geometric admissibility as a proposition.",
+      "dependencies": "The representation uses finite side and multiplicity types and the cardinality of the subtype. The side bounds follow from fitting inside the host and the copy bound follows from the sum of piece areas.",
+      "hypotheses": "Each copy lies inside the host. For each distinct pair one of four weak separating inequalities holds, making the interiors disjoint. Every point of the host lies in a copy.",
+      "nonvacuity": "A single piece of the same two dimensions as the host yields one of the counted multisets for every positive admissible pair.",
+      "quantifiers": "For each admissible host size, the count ranges over multiplicities. For a given multiplicity function, it asks whether real placements and orientation choices exist for all indexed copies.",
+      "scope_and_credit": "Section One, subsection One of the four authors' paper defines the geometrically tileable multiset count. The formalization retains the geometric condition and the same identification of types.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At width one the sum is one. The empty sum at width zero lies outside the positive width values required on the tail.",
+      "clause": "harmonic-number",
+      "conclusion": "Shifting the indexing origin by one gives the same harmonic sum as in the paper, used both in the leading expression and in the width criterion.",
+      "definitions": "Lean sums the reciprocal of the real cast of the index plus one over the natural number range ending just before the width.",
+      "dependencies": "The representation needs the finite range sum, natural number to real coercion and ordinary real addition and division from Mathlib.",
+      "hypotheses": "At the positive widths considered in the manuscript, all reciprocal denominators are positive and the range contains at least its first term.",
+      "nonvacuity": "The term at index zero in the Lean sum contributes one at any positive width, so the harmonic factor is positive throughout the admissible range.",
+      "quantifiers": "The harmonic value is evaluated at the current positive integer width in each sequence term. It is a finite sum with one term per integer index from one to the width.",
+      "scope_and_credit": "The harmonic sum is defined in the introduction of the original paper and appears in its Theorem One dot Two. The width criterion reuses that same sum.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At width one the pi power has exponent zero, and positive area makes the leading denominator meaningful also when the two sides are equal.",
+      "clause": "full-leading-term",
+      "conclusion": "The factorial exponent is width less one half, the pi exponent is the binomial coefficient of width and two, and the harmonic exponent is width squared plus one divided as a whole by four.",
+      "definitions": "The Lean definition multiplies the factorial and pi factors, the harmonic ratio raised to the stated real exponent, and the exponential with the stated square root argument, with the same denominator.",
+      "dependencies": "Lean uses factorial, a natural binomial exponent, real powers, the square root and the exponential. The exponential argument is pi times the square root of two thirds of area times the harmonic sum.",
+      "hypotheses": "The area is positive on the domain, and the harmonic base and factorial base of the real powers are positive. These conditions give the displayed terms their ordinary real meanings.",
+      "nonvacuity": "All factors of the leading term are positive for positive admissible inputs, so the ratio on the left side has a positive normalizing denominator along the tail.",
+      "quantifiers": "The paper proves the displayed equivalent for each fixed positive width. The expression itself is a function of width and length and can be evaluated along every admissible sequence.",
+      "scope_and_credit": "The full leading expression is attributed to the original paper's Theorem One dot Two on page three and its fixed width derivation in Section Four, subsection One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality of width and length is allowed. The zero length term may be arbitrary because both limits are taken along the natural numbers tending to infinity.",
+      "clause": "arbitrary-positive-width-sequence",
+      "conclusion": "These bounds define the domain for which the two limit statements are compared, with bounded and oscillating width functions included.",
+      "definitions": "Natural number functions with the positivity restriction are extensions of functions from positive integers to positive integers. Any value at length zero is admissible for the extension.",
+      "dependencies": "The natural number order provides the pointwise bounds and its tail filter restricts the analytic statements to eventual behavior.",
+      "hypotheses": "The lower inequality gives width at least one and the upper inequality gives width at most length. Both inequalities are required at every positive length.",
+      "nonvacuity": "The constant width one is admissible at every positive length. The identity function is also admissible and represents the full width boundary.",
+      "quantifiers": "Lean universally quantifies every natural number width function, then imposes its two inequalities at every strictly positive length.",
+      "scope_and_credit": "This registration treats the host dimensions in increasing order as in the original paper and preserves the arbitrary dependence of width on length asked in the second sentence.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Changing the zero index affects neither limit. A sequence may oscillate, so the equivalence compares the two limits without presuming the existence of any other limit.",
+      "clause": "two-limit-equivalence",
+      "conclusion": "The Lean equivalence gives both directions, from the growth criterion to a normalized count tending to one and from a normalized count tending to one back to the growth criterion.",
+      "definitions": "The left limit uses the tileable count and the leading term at the current area and width. The right limit uses the seventh power of that width times its harmonic number divided by length.",
+      "dependencies": "Lean expresses both directions with the real neighborhood filter at the respective limit values. The prior written proof derives them by a uniform estimate of the normalized count.",
+      "hypotheses": "The quantified positive input condition ensures meaningful real ratios for all positive indices. No monotonicity or divergence hypothesis is imposed on the width.",
+      "nonvacuity": "For a constant width of one the right expression tends to zero. The quantified domain also includes the equal side sequence for which the right expression grows without bound.",
+      "quantifiers": "The two statements are evaluated for the same arbitrary admissible width sequence and the same natural number index tending to infinity.",
+      "scope_and_credit": "The four original authors posed the second sentence of item one in Section Six. The fixed Trureturing note states both directions at the end of Section Four and credits the public proof posted by loning at the start of that section.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "522d819f43da4e954e1e389cea86bcfe6a879a3636aaa97be731f26db73033c4",
+  "repository": "lean4human/L4H-20261211-145758-228F-ExactWidthRangeForRectanglePartitionAsymptotics",
+  "reviewer_operation": "site-review-Kr8IxWjPq6qFx_7C3dat9OitoSzUyIU1H3AVw_lSaK8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two positive integer sides, rotation classes, tileability and harmonic number follow the original definitions. The normalization matches the full fixed width expression in Theorem One dot Two. The second sentence of Section Six, item one asks independently for the range of width functions preserving that expression. The cited written proof supplies the necessary and sufficient criterion along every admissible sequence. The five clauses account for the count, the harmonic factor, the complete leading expression, the sequence domain and both directions of the limit claim.",
+  "source_digest": "b14a70c84d4de70ef1d8a9d3c3559a6b0cd53563cb6b1627911d1278ddcc2ae8",
+  "target_id": "proposition"
+}
