@@ -24,6 +24,30 @@
           "value": "该判据确定了原矩形分拆渐近公式对哪些宽度序列仍然成立，并保留完整的乘法前因子。"
         }
       },
+      "review": {
+        "boundary_cases": "Widths one and equal to length are permitted. The unrestricted input zero does not affect a tail limit. For each positive admissible pair, the harmonic number, area and full leading term are positive.",
+        "correspondence": {
+          "conclusion": "The ratio of the partition count to the full leading term tends to one if and only if the seventh power of the width times its harmonic number divided by length tends to zero.",
+          "correspondence": "Lean counts bounded multiplicity functions on sorted side lengths that have a placement witness. It substitutes the current width into the leading term and uses the same natural number tail filter for the two limits.",
+          "definitions": "Section One, subsection One identifies piece types up to quarter turns and counts each multiset that admits an axis parallel tiling once. The leading term uses the harmonic number, area, factorial and real powers in Theorem One dot Two.",
+          "hypotheses": "The length ranges through positive integers. The width is an arbitrary positive integer function of length with width at most length at every positive input. This admits bounded and oscillating sequences.",
+          "reviewer": "site-review-Kr8IxWjPq6qFx_7C3dat9OitoSzUyIU1H3AVw_lSaK8",
+          "scope": "The target answers the question in the second sentence, which concerns the full leading equivalent for changing widths. The first sentence separately asks for an effective error in the fixed width theorem and a rate for the packing ratio.",
+          "source_statement": "Section Six, first item, second sentence on page sixteen of the first arXiv version asks for the range of width functions preserving Theorem One dot Two. The frozen manuscript states the exact criterion in the fixed written solution."
+        },
+        "dependencies": "The count uses finite multiplicities and existential geometric witnesses. The leading term and limits use standard Mathlib definitions. The frozen declaration has no dependency on a theorem giving the requested exact range.",
+        "domains": "Both host dimensions and all piece lengths are positive integers on the domain in question. Placements and limits use real numbers. The width functions are represented by natural number functions restricted at all positive inputs.",
+        "evidence": {
+          "audit_sha256": "fdba97e8aa8e197e09c9744b34bccfbe20b1a6dad810e946ba6e4f920311cd0e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "522d819f43da4e954e1e389cea86bcfe6a879a3636aaa97be731f26db73033c4"
+        },
+        "nonvacuity": "A constant width of one and the sequence whose width equals its length both satisfy the hypotheses. Tileability is witnessed for every positive host by a single piece of its own dimensions.",
+        "preparer": "site-publication-936dd3974081fa1b8f8d6f02609bada4744915dc",
+        "reviewer": "site-review-Kr8IxWjPq6qFx_7C3dat9OitoSzUyIU1H3AVw_lSaK8",
+        "source_sha256": "b14a70c84d4de70ef1d8a9d3c3559a6b0cd53563cb6b1627911d1278ddcc2ae8",
+        "target_digest": "750eec2ba41250582b6f7bdef569c6535abf46d0c5159f2e3b17944b87f57b3f"
+      },
       "source": {
         "authors": [
           "Krystian Gajdzica",
@@ -37,7 +61,7 @@
         "revision": "936dd3974081fa1b8f8d6f02609bada4744915dc",
         "sha256": "b14a70c84d4de70ef1d8a9d3c3559a6b0cd53563cb6b1627911d1278ddcc2ae8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "750eec2ba41250582b6f7bdef569c6535abf46d0c5159f2e3b17944b87f57b3f"
     }
   }
